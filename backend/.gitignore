@@ -1,0 +1,19 @@
+# Environment variables
+.env
+.env.*
+
+# Node.js
+node_modules/
+frontend/dist/
+
+# Python
+_pycache_/
+*.py[cod]
+venv/
+.venv/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
